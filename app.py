@@ -342,13 +342,11 @@ with col_chat:
 
     # Cenários rápidos para a demo
     st.caption("⚡ Simulação rápida (1 clique):")
-    c1, c2, c3 = st.columns(3)
+    c1, c2 = st.columns(2)
     prompt_rapido = None
-    if c1.button("🟢 Poça Boa Viagem", use_container_width=True):
-        prompt_rapido = "Estou na Av. Boa Viagem, choveu um pouco e formou uma poça pequena na calçada, mas o trânsito segue normal."
-    if c2.button("🔴 Muro no Ibura", use_container_width=True):
+    if c1.button("🔴 Muro no Ibura", use_container_width=True):
         prompt_rapido = "Socorro! Moro na ladeira do Ibura com minha família de 4 pessoas, o muro de arrimo rachou e está descendo lama no quintal!"
-    if c3.button("🔁 2.º Relato Ibura", use_container_width=True):
+    if c2.button("🔁 2.º Relato Ibura", use_container_width=True):
         prompt_rapido = "Sou vizinho aqui na ladeira do Ibura, confirmo que o muro rachou ainda mais e começou a cair pedra na escadaria!"
 
     col_foto, col_voz = st.columns(2)
